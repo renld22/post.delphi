@@ -1,0 +1,28 @@
+# Delphi/Pascal Project Files
+
+# Compiled Units/Objects
+*.dcu
+*.obj
+
+# Executables and Libraries
+*.exe
+*.dll
+*.bpl
+*.dcp
+
+# Project/Build Files
+*.~*
+*.bak
+*.identcache
+*.res
+*.local
+*.cfg
+__history/
+
+# Debug Information
+*.map
+*.tds
+*.drc
+
+# Delphi IDE History
+*/__history
